@@ -1,0 +1,75 @@
+# Arbitrum Bridge transactions prototype
+
+A clickable **design prototype** of a redesigned Arbitrum Bridge, end to end: pick a token and network on each side, compare routes, send, then follow the transfer in a live view and on a redesigned Transactions page.
+It is **not the live bridge**: wallets, balances, quotes and transactions are simulated, and nothing connects to a real wallet or sends anything on-chain.
+
+- Prototype: https://milobooke.github.io/arbitrum-bridge-transactions-prototype/
+- Live bridge: https://portal.arbitrum.io/bridge
+
+Prototype last updated 9 December 2026.
+
+## How to try it
+
+1. On Bridge, open either token to pick a token and its network in one step.
+2. Enter an amount, compare the routes, then review and confirm.
+3. The transaction opens over the card. Follow it there or under Txns.
+4. Open **Prototype** in the top bar to switch wallets, open any transaction state, or skip the clock ahead. A 15-minute deposit arrives; a 7-day withdrawal becomes claimable.
+
+Direct links:
+
+- Transactions page: https://milobooke.github.io/arbitrum-bridge-transactions-prototype/?view=txns
+- A wallet with a long history: https://milobooke.github.io/arbitrum-bridge-transactions-prototype/?view=txns&scenario=heavy
+- A new wallet: https://milobooke.github.io/arbitrum-bridge-transactions-prototype/?view=txns&scenario=new
+- A deposit that needs a retry: https://milobooke.github.io/arbitrum-bridge-transactions-prototype/?view=txns#tx-a-retry
+- A withdrawal that is ready to claim: https://milobooke.github.io/arbitrum-bridge-transactions-prototype/?view=txns#tx-a-claim
+- A withdrawal in its waiting period: https://milobooke.github.io/arbitrum-bridge-transactions-prototype/?view=txns#tx-a-wait
+
+## What the prototype shows
+
+### Bridge
+
+- One token-and-network picker per side replaces the four network and token dropdowns.
+- Routes sit beside the card with amount received, network cost and time. A review step comes before sending.
+- Core chains are Arbitrum One, Ethereum, Robinhood Chain, Solana and Arbitrum Nova. Solana uses its own wallet.
+- Confirming opens the live transaction view over the card. No transaction list sits on the bridge page.
+
+### Transactions page
+
+- One list replaces the Pending and Settled tabs: **Needs you**, **In progress**, then history by date.
+- Nine status labels: Retry needed, Ready to claim, Signature needed, In transit, Waiting period, Completed, Refunded, Failed, Expired.
+- Only a transaction with a deadline (Retry needed) is tinted. Completed rows carry no label.
+- History is ordered by last activity, so a claim made today sits under Today.
+- Filters for status, network, token and date apply to the whole list. A notice appears when a filter hides something that needs you.
+- Search by wallet address, ENS name or transaction hash, including Solana addresses and signatures.
+- Long histories: a month list with counts, text search, and 40 rows at a time.
+
+### Transaction view
+
+- Opens right after sending and from any row, beside the list or the bridge card. Each transaction has its own link.
+- A status card with the one fact that matters and the one action (Retry, Claim or Resume).
+- A timeline with the real milestones of the route, such as the challenge period of a withdrawal.
+- Short of gas for a claim: the action becomes "Get ETH", which fills the bridge card. The claim unlocks when that ETH arrives.
+- A transfer that runs late says so, with the time elapsed against the route's usual time.
+- Transaction hashes sit on the timeline steps. Details list the costs and the recipient address. Hashes and addresses have copy and an explorer link.
+- One "Get help" button, linking to the Arbitrum docs.
+
+### Signals and states
+
+- A count on the Txns nav item, a toast when a transfer arrives, and the tab title.
+- Loading with saved rows first, one network failing, all networks failing, an empty wallet, no wallet connected.
+- Phone layouts for every screen.
+
+## Not final
+
+- Sample transactions, times and fees are invented.
+- Route rules are more generous than the live bridge will be. The prototype allows swaps on one network and some routes with no Arbitrum chain on either side.
+- This build uses system fonts in place of the bridge's typeface.
+
+## Data
+
+Token lists, prices and logos are a LiFi snapshot from 18 November 2026.
+Network names and chain IDs come from the Arbitrum Portal repository.
+
+## Files
+
+This repository holds the built site only: `index.html`, `app.js`, `styles.css`, `tokens.json` and image assets.
