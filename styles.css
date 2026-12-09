@@ -594,6 +594,12 @@
 .tx .pairic .tok{position:absolute;top:1px;border-radius:50%;box-shadow:0 0 0 2.5px var(--s2);background:var(--s2)}
 .tx .pairic .a{left:0}
 .tx .pairic .b{left:22px}
+.tx .pairic.is-one .a{left:11px}
+.tx .pairic .nb{position:absolute;bottom:-2px;border-radius:50%;box-shadow:0 0 0 2px var(--s2);line-height:0;z-index:1}
+.tx .pairic .nb-l{left:-3px}
+.tx .pairic .nb-r{right:-3px}
+.tx .pairic.is-one .nb-l{left:6px}
+.tx .pairic.is-one .nb-r{right:6px}
 .tx .l1{font-size:15px;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .tx .l1 .i{color:var(--t4);width:14px;height:14px;display:inline-block;vertical-align:-2px;margin:0 5px}
 .tx .l2{font-size:12.5px;color:var(--t3);margin-top:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
