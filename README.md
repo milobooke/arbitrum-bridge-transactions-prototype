@@ -10,19 +10,21 @@ Prototype last updated 9 December 2026.
 
 ## How to try it
 
-1. On Bridge, open either token to pick a token and its network in one step.
-2. Enter an amount, compare the routes, then review and confirm.
-3. The transaction opens over the card. Follow it there or under Txns.
+The link opens on the Transactions page, with a sample wallet connected.
+
+1. Open any row to see the transaction view. Try Retry, Claim or Resume on the rows under "Needs you".
+2. Go to **Bridge** in the navigation. Open either token to pick a token and its network in one step.
+3. Enter an amount, compare the routes, then review and confirm. The transaction opens over the card. Follow it there or under Txns.
 4. Open **Prototype** in the top bar to switch wallets, open any transaction state, or skip the clock ahead. A 15-minute deposit arrives; a 7-day withdrawal becomes claimable.
 
 Direct links:
 
-- Transactions page: https://milobooke.github.io/arbitrum-bridge-transactions-prototype/?view=txns
-- A wallet with a long history: https://milobooke.github.io/arbitrum-bridge-transactions-prototype/?view=txns&scenario=heavy
-- A new wallet: https://milobooke.github.io/arbitrum-bridge-transactions-prototype/?view=txns&scenario=new
-- A deposit that needs a retry: https://milobooke.github.io/arbitrum-bridge-transactions-prototype/?view=txns#tx-a-retry
-- A withdrawal that is ready to claim: https://milobooke.github.io/arbitrum-bridge-transactions-prototype/?view=txns#tx-a-claim
-- A withdrawal in its waiting period: https://milobooke.github.io/arbitrum-bridge-transactions-prototype/?view=txns#tx-a-wait
+- Bridge page: https://milobooke.github.io/arbitrum-bridge-transactions-prototype/?view=bridge
+- A wallet with a long history: https://milobooke.github.io/arbitrum-bridge-transactions-prototype/?scenario=heavy
+- A new wallet: https://milobooke.github.io/arbitrum-bridge-transactions-prototype/?scenario=new
+- A deposit that needs a retry: https://milobooke.github.io/arbitrum-bridge-transactions-prototype/#tx-a-retry
+- A withdrawal that is ready to claim: https://milobooke.github.io/arbitrum-bridge-transactions-prototype/#tx-a-claim
+- A withdrawal in its waiting period: https://milobooke.github.io/arbitrum-bridge-transactions-prototype/#tx-a-wait
 
 ## What the prototype shows
 
