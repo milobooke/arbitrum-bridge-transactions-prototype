@@ -561,7 +561,7 @@
 .tx .drop:hover{color:#fff}
 .tx .drop.is-on{border-color:var(--blue2);color:#fff;background:rgba(91,130,245,.14)}
 .tx .drop .i{width:14px;height:14px}
-.tx .menu-pop{position:absolute;top:38px;left:0;z-index:25;min-width:190px;max-height:340px;overflow:auto;background:var(--s3);border:1px solid var(--line2);border-radius:12px;padding:6px;box-shadow:0 16px 48px rgba(0,0,0,.6)}
+.tx .menu-pop{position:absolute;top:38px;left:0;z-index:25;min-width:190px;max-height:min(640px,calc(100vh - 200px));overflow:auto;background:var(--s3);border:1px solid var(--line2);border-radius:12px;padding:6px;box-shadow:0 16px 48px rgba(0,0,0,.6)}
 .tx .menu-pop.is-right{left:auto;right:0}
 .tx .menu-pop.is-wide{min-width:230px}
 .tx .mi{display:flex;align-items:center;gap:8px;width:100%;padding:8px;border-radius:8px;font-size:13.5px;color:var(--t2);text-align:left}
@@ -794,7 +794,13 @@
 .tx .toast-t{flex:1}
 @media (max-width:1100px){.tx .row{grid-template-columns:54px minmax(0,.85fr) minmax(0,1fr) 100px auto}}
 @media (max-width:940px){.tx .via{display:none}}
-@media (max-width:760px){.tx .page{padding:14px 12px 40px}
+.tx .l2-to .i{width:13px;height:13px;vertical-align:-2px;margin-right:4px}
+.tx .l2-to .mono{font-size:12px}
+.tx .to-line{display:flex;align-items:center;gap:6px;font-size:12.5px;color:var(--t2);padding:0 4px}
+.tx .pairbox .to-line{margin:-2px 0 0 52px;padding:0}
+@media (max-width:760px){.tx .l2-to{display:block}
+.tx .l2-sep{display:none}
+.tx .page{padding:14px 12px 40px}
 .tx .ph{flex-direction:column;align-items:stretch;gap:10px}
 .tx h1{font-size:22px}
 .tx .searchwrap{width:100%}

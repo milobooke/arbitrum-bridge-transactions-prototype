@@ -20,7 +20,6 @@ The link opens on the Transactions page, with a sample wallet connected.
 Direct links:
 
 - Bridge page: https://milobooke.github.io/arbitrum-bridge-transactions-prototype/?view=bridge
-- A wallet with a long history: https://milobooke.github.io/arbitrum-bridge-transactions-prototype/?scenario=heavy
 - A new wallet: https://milobooke.github.io/arbitrum-bridge-transactions-prototype/?scenario=new
 - A deposit that needs a retry: https://milobooke.github.io/arbitrum-bridge-transactions-prototype/#tx-a-retry
 - A withdrawal that is ready to claim: https://milobooke.github.io/arbitrum-bridge-transactions-prototype/#tx-a-claim
@@ -43,7 +42,10 @@ Direct links:
 - History is ordered by last activity, so a claim made today sits under Today.
 - Filters for status, network, token and date apply to the whole list. A notice appears when a filter hides something that needs you.
 - Search by wallet address, ENS name or transaction hash, including Solana addresses and signatures.
-- Long histories: a month list with counts, text search, and 40 rows at a time.
+- Long histories: the sample wallet goes back to 2021. The date menu lists this year's months and one row per earlier year. Rows load 40 at a time.
+- Logos: one coin when the token stays the same, with the source network on its left and the destination on its right. Two coins when the token changes.
+- When less arrives than was sent, the row shows both amounts, with "~" until delivery.
+- A transfer to another address names it in the row and in the view. A transfer within the same wallet shows no recipient.
 
 ### Transaction view
 
@@ -52,7 +54,7 @@ Direct links:
 - A timeline with the real milestones of the route, such as the challenge period of a withdrawal.
 - Short of gas for a claim: the action becomes "Get ETH", which fills the bridge card. The claim unlocks when that ETH arrives.
 - A transfer that runs late says so, with the time elapsed against the route's usual time.
-- Transaction hashes sit on the timeline steps. Details list the costs and the recipient address. Hashes and addresses have copy and an explorer link.
+- Transaction hashes sit on the timeline steps. Details list the costs, including fees and price impact when less arrives than was sent. Hashes and addresses have copy and an explorer link.
 - One "Get help" button, linking to the Arbitrum docs.
 
 ### Signals and states
