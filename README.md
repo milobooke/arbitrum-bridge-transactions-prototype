@@ -46,6 +46,7 @@ Direct links:
 - Logos: one coin when the token stays the same, with the source network on its left and the destination on its right. Two coins when the token changes.
 - When less arrives than was sent, the row shows both amounts, with "~" until delivery.
 - A transfer to another address names it in the row and in the view. A transfer within the same wallet shows no recipient.
+- A batch deposit (a token plus ETH in one Arbitrum Bridge deposit) is one row, such as "1,500 ARB + 0.01 ETH". Its value is the total, and the view lists both assets as sent and as received.
 
 ### Transaction view
 
