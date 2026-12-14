@@ -44,6 +44,7 @@ Direct links:
 - Search by wallet address, ENS name or transaction hash, including Solana addresses and signatures.
 - Long histories: the sample wallet goes back to 2021. The date menu lists this year's months and one row per earlier year. Rows load 40 at a time.
 - Logos: one coin when the token stays the same, with the source network on its left and the destination on its right. Two coins when the token changes.
+- Rows show the amounts and the logos, not the network names or the provider. Those are in the transaction view, and on hover.
 - When less arrives than was sent, the row shows both amounts, with "~" until delivery.
 - A transfer to another address names it in the row and in the view. A transfer within the same wallet shows no recipient.
 - A batch deposit (a token plus ETH in one Arbitrum Bridge deposit) is one row, such as "1,500 ARB + 0.01 ETH". Its value is the total, and the view lists both assets as sent and as received.
