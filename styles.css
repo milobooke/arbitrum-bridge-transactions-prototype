@@ -836,6 +836,19 @@
 @media (min-width:761px){.tx .p-title .iconbtn{display:none}}
 @media (prefers-reduced-motion:reduce){.tx .i-spin,.tx .sk,.tx .panel,.tx .segs .sg-now::after{animation:none}
 .tx .page,.tx .bridgewrap{transition:none}}
+.tx .tools{justify-content:flex-start}
+.tx .only-phone,.tx .search-toggle{display:none}
+.tx .row-needs .meta{margin-top:0;color:var(--t2);font-size:13px}
+@media (max-width:760px){.tx .only-wide{display:none}
+.tx .only-phone{display:inline}
+.tx .ph{flex-direction:row;flex-wrap:wrap;align-items:center;gap:10px}
+.tx .ph h1{flex:1;min-width:0}
+.tx .search-toggle{display:grid;flex:none}
+.tx .ph .searchwrap{display:none}
+.tx .ph.is-search .searchwrap{display:block;width:100%}
+.tx .drops{flex-wrap:wrap;gap:4px}
+.tx .drops .drop{font-size:12.5px;padding-left:8px;padding-right:4px;gap:2px}
+.tx .drops .drop-ic{display:none}}
 /* ---------- page ---------- */
 /* Written once for the whole prototype. The bridge's rules live under .bx, the transactions rules under .tx. */
 html, body { height: 100%; }
